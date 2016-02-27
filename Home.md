@@ -45,9 +45,12 @@ For the *Shift* functions use the matching left or right Shift button depending 
 * **Filter** - Cutoff of Filter device (device 1 of track 1/8)
 * **Shift+Filter** - Resonance of Filter device (device 1 of track 1/8)
 * **Filter Button** - Filter device On/Off (device 1 of track 1/8)
-* **4 Knobs** - "Mix"-Parameter Device 2-4 on track 1/8
-* **Shift+4 Knobs** - Volume of track 2-4/6-9 (the 4 sub-tracks)
-* **4 On/Macro Btns** - Device 2-4 On/Off on track 1/8
+* **4 Knobs** - "Mix"-Parameter of device 2-4 on track 1/8
+* **Shift+4 Knobs** - Volume of track 3-6/9-12 (the 4 sub-tracks)
+* **4 On/Macro Btns** - Turn device 2-4 On/Off on track 1/8
 * **Shift+4 On/Macro** - Mute track 3-6/9-12 (the 4 sub-tracks)
 * **Pads (Sampler)** - Start clip
 * **Shift (Left)+Pads (Sampler)** - Select scene range
+* **Pads (Slicer)** - no function
+* **Pads (Loop)** - no function
+* **Pads (Hot Cue)** - no function
