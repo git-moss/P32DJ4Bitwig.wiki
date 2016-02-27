@@ -95,3 +95,8 @@ Keep the *Right Shift* button pressed and press the *second pad on the left deck
 * **Pads (Hot Cue)** - No function
 * **Cue (Left)** - No function
 * **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
+
+## Mode 3: Device Mode
+
+Keep the *Right Shift* button pressed and press the *third pad on the left deck* to enter that mode.
+
