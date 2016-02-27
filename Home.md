@@ -14,8 +14,10 @@ There is also a series of in-depth tutorial videos available: https://www.youtub
 
 * **Play (Right)** - Start/Stop playback. Double click to move play cursor to start of song.
 * **Shift (Right)+Play (Right)** - Toggle repeat
-* **Sync (Right)** - TODO
-* **Cue (Right)** - TODO
+* **Sync (Right)** - TODO Toggle Automation Write
+* **Shift (Right)+Sync (Right)** - TODO Toggles the clip launcher automation write enabled state of the transport.
+* **Cue (Right)** - TODO Undo
+* **Shift (Right)+Cue (Right)** - TODO Redo
 
 ## Mode 1: DJ Mode
 
@@ -36,7 +38,7 @@ There is also a series of in-depth tutorial videos available: https://www.youtub
 
 For the *Shift* functions use the matching left or right Shift button depending if the knob/button whose function you want to trigger is on the left or right.
 
-* **Load** - TODO
+* **Load** - no function (should open the song browser but currently not possible)
 * **3-Band EQ** - Low, Mid, High of EQ DJ (or 1st 3 parameters of any other device)
 * **Record** - TODO Turn on/off EQ of left deck
 * **Slip** - TODO Turn on/off EQ of right deck
@@ -51,6 +53,6 @@ For the *Shift* functions use the matching left or right Shift button depending 
 * **Shift+4 On/Macro** - Mute track 3-6/9-12 (the 4 sub-tracks)
 * **Pads (Sampler)** - Start clip
 * **Shift (Left)+Pads (Sampler)** - Select scene range
-* **Pads (Slicer)** - no function
-* **Pads (Loop)** - no function
-* **Pads (Hot Cue)** - no function
+* **Pads (Slicer)** - no function (will get functions when Bitwig API gets extensions for loop mangling)
+* **Pads (Loop)** - no function (will get functions when Bitwig API gets extensions for loop mangling)
+* **Pads (Hot Cue)** - no function (will get functions when Bitwig API gets extensions for loop mangling)
