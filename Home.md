@@ -25,8 +25,8 @@ The following functions are always the same in all modes.
 * **Loop (Left)** - Change tempo
 * **Shift (Left)+Loop (Left)** - Change tempo fine
 * **Loop Button (Left)** - Tap Tempo
-* **Loop (Right)** - TODO Move play cursor (fast)
-* **Shift (Right)+Loop (Right)** - TODO Move play cursor (slow)
+* **Loop (Right)** - Move play cursor (fast)
+* **Shift (Right)+Loop (Right)** - Move play cursor (slow)
 * **Loop Button (Right)** - Toggle metronome
 
 ## Mode 1: DJ Mode
