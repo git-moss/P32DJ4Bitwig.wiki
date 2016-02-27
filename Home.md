@@ -29,7 +29,7 @@ The following functions are always the same in all modes.
 * **Shift (Right)+Loop (Right)** - Move play cursor (slow)
 * **Loop Button (Right)** - Toggle metronome
 
-To change modes keep the **Right Shift* button pressed and use the lit pads on the left deck.
+To change modes keep the *Right Shift* button pressed and use the lit pads on the left deck.
 
 ## Mode 1: DJ Mode
 
@@ -68,5 +68,5 @@ For the *Shift* functions use the matching left or right Shift button depending 
 
 ## Mode 2: Mix Mode
 
-Keep the **Right Shift* button pressed and press the *second pad on the left deck* to enter that mode.
+Keep the *Right Shift* button pressed and press the *second pad on the left deck* to enter that mode.
 
