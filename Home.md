@@ -55,7 +55,7 @@ For the *Shift* functions use the matching left or right Shift button depending 
 * **Shift+4 On/Macro** - Mute track 3-6/9-12 (the 4 sub-tracks)
 * **Pads (Sampler)** - Start clip
 * **Shift (Left)+Pads (Sampler)** - Select scene range
-* **Sync (Left)+Pads (Sampler)** - TODO Stop clip
+* **Sync (Left)+Pads (Sampler)** - Stop clip playback on that track
 * **Pads (Slicer)** - no function (will get functions when Bitwig API gets extensions for loop mangling)
 * **Pads (Loop)** - no function (will get functions when Bitwig API gets extensions for loop mangling)
 * **Pads (Hot Cue)** - no function (will get functions when Bitwig API gets extensions for loop mangling)
