@@ -12,27 +12,29 @@ There is also a series of in-depth tutorial videos available: https://www.youtub
 
 ## Features
 
+The following functions are always the same in all modes.
+
 * **Play (Right)** - Start/Stop playback. Double click to move play cursor to start of song.
 * **Shift (Right)+Play (Right)** - Toggle repeat
 * **Sync (Right)** - TODO Toggle Automation Write
 * **Shift (Right)+Sync (Right)** - TODO Toggles the clip launcher automation write enabled state of the transport.
 * **Cue (Right)** - TODO Undo
 * **Shift (Right)+Cue (Right)** - TODO Redo
+* **Browse** - Master Volume (fast)
+* **Shift+Browse** - Master Volume (slow)
+* **Loop (Left)** - Change tempo
+* **Shift (Left)+Loop (Left)** - Change tempo fine
+* **Loop Button (Left)** - TODO Tap Tempo
+* **Loop (Right)** - TODO Move play cursor (fast)
+* **Shift (Right)+Loop (Right)** - TODO Move play cursor (slow)
+* **Loop Button (Right)** - TODO Set play cursor to the start of the song
 
 ## Mode 1: DJ Mode
 
 * **Crossfader** - Crossfade between A and B
-* **Browse** - Master Volume (fast)
-* **Shift+Browse** - Master Volume (slow)
-* **Vol-/+** - Turn Headphone Volume Up or Down
+* **Vol-/+** - Turn Headphone Volume Up or Down (volume of track 13)
 * **Display Left** - Tempo (100 is displayed as a dot, >= 200 as two dots, e.g. 138 BPM = "3.8"; 231 BPM = "3.1.")
 * **Display Right** - TODO Displays the tempo fractions (e.g. 138.53 BPM displays "53")
-* **Loop (Left)** - Change tempo
-* **Shift (Left)+Loop (Left)** - Change tempo fine
-* **Loop Button (Left)** - TODO Tap Tempo
-* **Loop (Right)** - TODO
-* **Shift (Right)+Loop (Right)** - TODO
-* **Loop Button (Right)** - TODO
 
 ### Deck Left/Right
 
