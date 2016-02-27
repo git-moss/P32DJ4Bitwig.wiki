@@ -70,3 +70,28 @@ For the *Shift* functions use the matching left or right Shift button depending 
 
 Keep the *Right Shift* button pressed and press the *second pad on the left deck* to enter that mode.
 
+* **Load** - A: Add instrument track, B: Add audio track
+* **3-Band EQ** - Send 3-8 (Low A = Send 3 ... High B = Send 8)
+* **Record** - Start/Stop recording
+* **Slip** - Toggle launcher overdub
+* **Vol-/+** - No function
+* **Headphone** - A: Solo selected track, B: Mute selected track
+* **Volumefader** - A: Change Volume of selected track, B: Change Panorama of selected track
+* **Filter** - Change Send 1/2 volume (fast)
+* **Shift+Filter** - Change Send 1/2 volume (slow)
+* **Filter Button** - Reset Send 1/2 volume
+* **4 Knobs** - Change the Volume of track 1-4/5-8
+* **Shift+4 Knobs** - Change the Panorama of track 1-4/5-8
+* **4 On/Macro Btns** - De-/Activate track 1-4/5-8
+* **Shift+4 On/Macro** - Toggle track monitor
+* **Pads (Sampler)**
+    * 1st (top) row: Select track 1-4/5-8
+    * 2nd row: Solo track 1-4/5-8
+    * 3rd row: Mute track 1-4/5-8
+    * 4th row: Rec Arm track 1-4/5-8
+* **Shift (Left)+Pads (Sampler)** - Select track bank
+* **Pads (Slicer)** - No function
+* **Pads (Loop)** - No function
+* **Pads (Hot Cue)** - No function
+* **Cue (Left)** - No function
+* **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
