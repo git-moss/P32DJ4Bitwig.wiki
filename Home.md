@@ -8,7 +8,7 @@ Get the latest stable release from: http://www.mossgrabers.de/Software/Bitwig/Bi
 
 **The version in GitHub might always be in an alpha or beta state, you have been warned!**
 
-There is also a series of in-depth tutorial videos available: https://www.youtube.com/playlist?list=PLqRWeSPiYQ67N0AzNAD84hD9HngDDKF3s
+There is also a series of in-depth tutorial videos available: *Upcoming*
 
 ## Features
 
@@ -16,10 +16,10 @@ The following functions are always the same in all modes.
 
 * **Play (Right)** - Start/Stop playback. Double click to move play cursor to start of song.
 * **Shift (Right)+Play (Right)** - Toggle repeat
-* **Sync (Right)** - TODO Toggle Automation Write
-* **Shift (Right)+Sync (Right)** - TODO Toggles the clip launcher automation write enabled state of the transport.
-* **Cue (Right)** - TODO Undo
-* **Shift (Right)+Cue (Right)** - TODO Redo
+* **Sync (Right)** - Toggle Automation Write
+* **Shift (Right)+Sync (Right)** - Toggles the clip launcher automation write enabled state of the transport.
+* **Cue (Right)** - Undo
+* **Shift (Right)+Cue (Right)** - Redo
 * **Browse** - Master Volume (fast)
 * **Shift+Browse** - Master Volume (slow)
 * **Loop (Left)** - Change tempo
