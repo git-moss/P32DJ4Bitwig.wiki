@@ -42,8 +42,8 @@ For the *Shift* functions use the matching left or right Shift button depending 
 
 * **Load** - no function (should open the song browser but currently not possible)
 * **3-Band EQ** - Low, Mid, High of EQ DJ (or 1st 3 parameters of any other device)
-* **Record** - TODO Turn on/off EQ of left deck
-* **Slip** - TODO Turn on/off EQ of right deck
+* **Record** - Turn on/off EQ of left deck
+* **Slip** - Turn on/off EQ of right deck
 * **Headphone** - Turn On/Off Headphone for Deck Left/Right
 * **Volumefader** - Volume of track 1/8
 * **Filter** - Cutoff of Filter device (device 1 of track 1/8)
