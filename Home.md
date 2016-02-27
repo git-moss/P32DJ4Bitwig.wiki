@@ -29,7 +29,11 @@ The following functions are always the same in all modes.
 * **Shift (Right)+Loop (Right)** - Move play cursor (slow)
 * **Loop Button (Right)** - Toggle metronome
 
+To change modes keep the **Right Shift* button pressed and use the lit pads on the left deck.
+
 ## Mode 1: DJ Mode
+
+Keep the **Right Shift* button pressed and press the *first pad on the left deck* to enter that mode.
 
 * **Crossfader** - Crossfade between A and B
 * **Vol-/+** - Turn Headphone Volume Up or Down (volume of track 13)
@@ -61,3 +65,8 @@ For the *Shift* functions use the matching left or right Shift button depending 
 * **Pads (Hot Cue)** - no function (will get functions when Bitwig API gets extensions for loop mangling)
 * **Cue (Left)** - no function
 * **Play (Left)** - no function
+
+## Mode 2: Mix Mode
+
+Keep the **Right Shift* button pressed and press the *second pad on the left deck* to enter that mode.
+
