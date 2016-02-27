@@ -13,7 +13,9 @@ There is also a series of in-depth tutorial videos available: https://www.youtub
 ## Features
 
 * **Play (Right)** - Start/Stop playback. Double click to move play cursor to start of song.
-* **Shift+Play (Right)** - Toggle repeat 
+* **Shift (Right)+Play (Right)** - Toggle repeat
+* **Sync (Right)** - TODO
+* **Cue (Right)** - TODO
 
 ## Mode 1: DJ Mode
 
@@ -21,19 +23,23 @@ There is also a series of in-depth tutorial videos available: https://www.youtub
 * **Browse** - Master Volume (fast)
 * **Shift+Browse** - Master Volume (slow)
 * **Vol-/+** - Turn Headphone Volume Up or Down
-* **Record** - TODO Turn on/off EQ of left deck
-* **Slip** - TODO Turn on/off EQ of right deck
 * **Display Left** - Tempo (100 is displayed as a dot, >= 200 as two dots, e.g. 138 BPM = "3.8"; 231 BPM = "3.1.")
-* **Display Right** -
-* **Loop (Left)** - Change tempo         TODO -> Right - Im aktuellen Track spulen?
-* **Shift (Left)+Loop (Left)** - Change tempo fine    TODO -> Right - Im aktuellen Track langsam spulen?
+* **Display Right** - TODO Displays the tempo fractions (e.g. 138.53 BPM displays "53")
+* **Loop (Left)** - Change tempo
+* **Shift (Left)+Loop (Left)** - Change tempo fine
+* **Loop Button (Left)** - TODO Tap Tempo
 * **Loop (Right)** - TODO
-* **ShiftLoop (Right)** - TODO
-* **Loop Button** - TODO Tap Tempo
+* **Shift (Right)+Loop (Right)** - TODO
+* **Loop Button (Right)** - TODO
 
-### Deck A/B
+### Deck Left/Right
+
+For the *Shift* functions use the matching left or right Shift button depending if the knob/button whose function you want to trigger is on the left or right.
+
 * **Load** - TODO
 * **3-Band EQ** - Low, Mid, High of EQ DJ (or 1st 3 parameters of any other device)
+* **Record** - TODO Turn on/off EQ of left deck
+* **Slip** - TODO Turn on/off EQ of right deck
 * **Headphone** - Turn On/Off Headphone for Deck Left/Right
 * **Volumefader** - Volume of track 1/8
 * **Filter** - Cutoff of Filter device (device 1 of track 1/8)
