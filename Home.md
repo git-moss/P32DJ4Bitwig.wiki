@@ -123,7 +123,7 @@ Keep the *Right Shift* button pressed and press the *third pad on the left deck*
 * **Pads (Slicer)** - Same as Mix mode
 * **Pads (Loop)** - Same as Mix mode
 * **Pads (Hot Cue)** - Same as Mix mode
-* **Sync (Left)** - No function
+* **Sync (Left)** - Open/close the window of the currently selected VST device (if any)
 * **Cue (Left)** - No function
 * **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
 
