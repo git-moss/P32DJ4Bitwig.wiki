@@ -33,6 +33,7 @@ To change modes keep the *Right Shift* button pressed and use the lit pads on th
 
 ## Mode 1: DJ Mode
 
+**Important:** This mode requires a specific layout of the tracks and devices in a Bitwig project! Use the template project coming with the script names *DJMode-Template.bwproject*. Open the project and then choose *Save as Template...* from the *File* menu to store it as a template.
 Keep the **Right Shift* button pressed and press the *first pad on the left deck* to enter that mode.
 
 * **Crossfader** - Crossfade between A and B
