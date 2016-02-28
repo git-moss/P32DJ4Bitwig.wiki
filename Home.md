@@ -100,3 +100,25 @@ Keep the *Right Shift* button pressed and press the *second pad on the left deck
 
 Keep the *Right Shift* button pressed and press the *third pad on the left deck* to enter that mode.
 
+* **Browse Button** - Open preset browser
+* **Load** - A: Add instrument track, B: Add audio track
+* **3-Band EQ** - Macro 3-8 (Low A = Macro 3 ... High B = Macro 8)
+* **Record** - Start/Stop recording
+* **Slip** - Toggle launcher overdub
+* **Vol-/+** - No function
+* **Headphone** - A: Solo selected track, B: Mute selected track
+* **Volumefader** - A: Change Volume of selected track, B: Change Panorama of selected track
+* **Filter** - Change Macro 1/2 value (fast)
+* **Shift+Filter** - Change Macro 1/2 value (slow)
+* **Filter Button** - Reset Macro 1/2 value
+* **4 Knobs** - Change the value of parameter 1-4/5-8 of the current device
+* **Shift+4 Knobs** - No function
+* **4 On/Macro Btns** - Turn on/off devices 1-8
+* **Shift+4 On/Macro** - No function
+* **Pads (Sampler)** - Same as in Mix mode
+* **Shift (Left)+Pads (Sampler)** - A: Select device bank, B: Select parameter bank
+* **Pads (Slicer)** - Same as Mix mode
+* **Pads (Loop)** - Same as Mix mode
+* **Pads (Hot Cue)** - Same as Mix mode
+* **Cue (Left)** - No function
+* **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
