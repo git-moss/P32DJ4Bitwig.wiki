@@ -122,3 +122,12 @@ Keep the *Right Shift* button pressed and press the *third pad on the left deck*
 * **Pads (Hot Cue)** - Same as Mix mode
 * **Cue (Left)** - No function
 * **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
+
+## Mode 3: Browse Mode
+
+Press the *browse button* in *Device Mode* to activate the *Browse Mode*. All functions are the same as in *Device Mode* except the following:
+
+* **Browse Knob** - Select a new preset
+* **Browse Button** - Accept new preset selection
+* **Shift+Browse Button** - Discard new preset selection
+* **Filter** - Left: Change selected Category, Right: Change selected Tag
