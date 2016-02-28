@@ -93,6 +93,7 @@ Keep the *Right Shift* button pressed and press the *second pad on the left deck
 * **Pads (Slicer)** - No function
 * **Pads (Loop)** - No function
 * **Pads (Hot Cue)** - No function
+* **Sync (Left)** - No function
 * **Cue (Left)** - No function
 * **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
 
@@ -120,6 +121,7 @@ Keep the *Right Shift* button pressed and press the *third pad on the left deck*
 * **Pads (Slicer)** - Same as Mix mode
 * **Pads (Loop)** - Same as Mix mode
 * **Pads (Hot Cue)** - Same as Mix mode
+* **Sync (Left)** - No function
 * **Cue (Left)** - No function
 * **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
 
