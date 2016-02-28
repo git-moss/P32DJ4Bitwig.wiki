@@ -123,7 +123,7 @@ Keep the *Right Shift* button pressed and press the *third pad on the left deck*
 * **Cue (Left)** - No function
 * **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
 
-## Mode 3: Browse Mode
+## Mode 4: Browse Mode
 
 Press the *browse button* in *Device Mode* to activate the *Browse Mode*. All functions are the same as in *Device Mode* except the following:
 
