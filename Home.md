@@ -1,7 +1,5 @@
 # Bitwig Studio | Hercules P32 DJ
 
-THIS IS WORK IN PROGRESS AND NOT YET RELEASED...
-
 Support script for the Hercules P32 DJ controller.
 
 Get the latest stable release from: http://www.mossgrabers.de/Software/Bitwig/Bitwig.html
