@@ -125,6 +125,17 @@ Press left Loop button to enter.
 * **Sync (Left)+Pads** - No function
 * **Cue (Left)+Pads** - No function
 
+### Sub Mode 4: Program Change
+
+Press left Hotcue button to enter.
+
+* **Pads** - Sends a program change.
+* **Shift (Left)+Pads**
+    * 1st (top) row (left): Select program range: 1-32, 33-64, 65-96, 97-128
+    * Pads on the right: Send bank change 1-16
+* **Sync (Left)+Pads** - No function
+* **Cue (Left)+Pads** - No function
+
 
 ## Mode 3: Device Mode
 
@@ -147,11 +158,7 @@ Keep the *Right Shift* button pressed and press the *third pad on the left deck*
 * **Shift+4 On/Macro** - No function
 * **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
 
-### Sub Mode 1: Mix
-
-Same as in Mix mode.
-
-### Sub Mode 2: Drum Sequencer
+### Sub Mode 1, 2, 3 and 4
 
 Same as in Mix mode.
 
