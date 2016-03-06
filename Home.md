@@ -112,6 +112,19 @@ Press left Slicer button to enter.
 * **Sync (Left)+Pads** - Only select the drum pad
 * **Cue (Left)+Pads** - Left pad rows select the grid resolution. Right pads act as cursor keys: Octave up/down, clip left/right
 
+### Sub Mode 3: Play
+
+Press left Loop button to enter.
+
+* **Pads** - Play the note depending on the current scale, base key and octave.
+* **Shift (Left)+Pads**
+    * 1st (top) row: Toggle In-Key/Chromatic
+    * 2nd row: Scale down/up
+    * 3rd row: Base key down/up
+    * 4th row: Octave down/up
+* **Sync (Left)+Pads** - No function
+* **Cue (Left)+Pads** - No function
+
 
 ## Mode 3: Device Mode
 
