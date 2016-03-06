@@ -86,18 +86,32 @@ Keep the *Right Shift* button pressed and press the *second pad on the left deck
 * **Shift+4 Knobs** - Change the Panorama of track 1-4/5-8
 * **4 On/Macro Btns** - De-/Activate track 1-4/5-8
 * **Shift+4 On/Macro** - Toggle track monitor
-* **Pads (Sampler)**
+* **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
+* **Pads (Loop)** - No function
+* **Pads (Hot Cue)** - No function
+
+### Sub Mode 1: Mix
+
+Press left Sampler button to enter.
+
+* **Pads**
     * 1st (top) row: Select track 1-4/5-8
     * 2nd row: Solo track 1-4/5-8
     * 3rd row: Mute track 1-4/5-8
     * 4th row: Rec Arm track 1-4/5-8
-* **Shift (Left)+Pads (Sampler)** - Select track bank
-* **Pads (Slicer)** - No function
-* **Pads (Loop)** - No function
-* **Pads (Hot Cue)** - No function
-* **Sync (Left)** - No function
+* **Shift (Left)+Pads** - Select track bank
+* **Sync (Left)** - Open/close the window of the currently selected VST device (if any)
 * **Cue (Left)** - No function
-* **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
+
+### Sub Mode 2: Drum Sequencer
+
+Press left Slicer button to enter.
+
+* **Pads** - Select and play the drum pad
+* **Shift (Left)+Pads** - Turn on/off the steps of the selected pad/drum in the currently selected clip
+* **Sync (Left)+Pads** - Only select the drum pad
+* **Cue (Left)+Pads** - Left pad rows select the grid resolution. Right pads act as cursor keys: Octave up/down, clip left/right
+
 
 ## Mode 3: Device Mode
 
@@ -118,14 +132,16 @@ Keep the *Right Shift* button pressed and press the *third pad on the left deck*
 * **Shift+4 Knobs** - No function
 * **4 On/Macro Btns** - Turn on/off devices 1-8
 * **Shift+4 On/Macro** - No function
-* **Pads (Sampler)** - Same as in Mix mode
-* **Shift (Left)+Pads (Sampler)** - A: Select device bank, B: Select parameter bank
-* **Pads (Slicer)** - Same as Mix mode
-* **Pads (Loop)** - Same as Mix mode
-* **Pads (Hot Cue)** - Same as Mix mode
-* **Sync (Left)** - Open/close the window of the currently selected VST device (if any)
-* **Cue (Left)** - No function
 * **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
+
+### Sub Mode 1: Mix
+
+Same as in Mix mode.
+
+### Sub Mode 2: Drum Sequencer
+
+Same as in Mix mode.
+
 
 ## Mode 4: Browse Mode
 
