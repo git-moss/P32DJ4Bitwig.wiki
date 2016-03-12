@@ -1,4 +1,4 @@
-# 1.10 (Unreleased)
+# 1.10
 * Fixed: Crash when selecting device mode.
 * Fixed: Display of tempo 99/100 was empty.
 
