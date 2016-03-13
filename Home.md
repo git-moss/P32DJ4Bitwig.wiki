@@ -6,7 +6,7 @@ Get the latest stable release from: http://www.mossgrabers.de/Software/Bitwig/Bi
 
 **The version in GitHub might always be in an alpha or beta state, you have been warned!**
 
-There is also a series of in-depth tutorial videos available: *Upcoming*
+There is also a tutorial video available: https://www.youtube.com/watch?v=NgEoxJ61OJM
 
 ## Features
 
