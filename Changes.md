@@ -1,3 +1,11 @@
+# 1.20 (Unreleased)
+
+* New: New preference setting to limit the volume control to 0dB (DJ style).
+* New: If you keep the left play button pressed to create a new clip you can now change the clip length with the left SIZE/ADJUST knob.
+* Improved: The selected track in track selection row in Mixmode is now drawn in blue and all other tracks in pink.
+* Fixed: Removed control of headphone volume in DJ mode which interfered with Hardware control of headphone and therefore is not necessary.
+* Fixed: Prevented selection of non existing tracks (caused popup window)
+
 # 1.10
 * Fixed: Crash when selecting device mode.
 * Fixed: Display of tempo 99/100 was empty.
