@@ -2,6 +2,8 @@
 
 * New: New preference setting to limit the volume control to 0dB (DJ style).
 * New: If you keep the left play button pressed to create a new clip you can now change the clip length with the left SIZE/ADJUST knob.
+* New: Added Option: Select Clip on Launch
+* New: Added Option: Stop Automation on knob release
 * New: Left Cue button executes Duplicate
 * Improved: The browser can now also be opened in the Mix Mode
 * Improved: The selected track in track selection row in Mixmode is now drawn in blue and all other tracks in pink.
