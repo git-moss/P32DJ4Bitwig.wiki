@@ -70,6 +70,7 @@ For the *Shift* functions use the matching left or right Shift button depending 
 
 Keep the *Right Shift* button pressed and press the *second pad on the left deck* to enter that mode.
 
+* **Browse Button** - Open preset browser
 * **Load** - A: Add instrument track, B: Add audio track
 * **3-Band EQ** - Send 3-8 (Low A = Send 3 ... High B = Send 8)
 * **Record** - Start/Stop recording
