@@ -26,6 +26,7 @@ The following functions are always the same in all modes.
 * **Loop (Right)** - Move play cursor (fast)
 * **Shift (Right)+Loop (Right)** - Move play cursor (slow)
 * **Loop Button (Right)** - Toggle metronome
+* **Vol-/+** - Turn Headphone Volume Up or Down
 
 To change modes keep the *Right Shift* button pressed and use the lit pads on the left deck.
 
@@ -36,7 +37,6 @@ To change modes keep the *Right Shift* button pressed and use the lit pads on th
 Keep the *Right Shift* button pressed and press the *first pad on the left deck* to enter that mode.
 
 * **Crossfader** - Crossfade between A and B
-* **Vol-/+** - Turn Headphone Volume Up or Down (volume of track 13)
 * **Display Left** - Tempo (100 is displayed as a dot, >= 200 as two dots, e.g. 138 BPM = "3.8"; 231 BPM = "3.1.")
 * **Display Right** - Displays the tempo fractions (e.g. 138.53 BPM displays "53")
 
