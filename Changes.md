@@ -1,4 +1,4 @@
-# 1.20 (Unreleased)
+# 1.20
 
 * New: New preference setting to limit the volume control to 0dB (DJ style).
 * New: If you keep the left play button pressed to create a new clip you can now change the clip length with the left SIZE/ADJUST knob.
