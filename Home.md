@@ -84,6 +84,7 @@ Keep the *Right Shift* button pressed and press the *second pad on the left deck
 * **Shift+4 Knobs** - Change the Panorama of track 1-4/5-8
 * **4 On/Macro Btns** - De-/Activate track 1-4/5-8
 * **Shift+4 On/Macro** - Toggle track monitor
+* **Cue (Left)** - Execute Duplicate
 * **Play (Left)** - Creates a new clip on the selected track and slot, starts play and enables overdub. Keep the button pressed and use the left SIZE/ADJUST knob to adjust the clip length.
 * **Pads (Loop)** - No function
 * **Pads (Hot Cue)** - No function
@@ -134,6 +135,13 @@ Press left Hotcue button to enter.
 * **Sync (Left)+Pads** - No function
 * **Cue (Left)+Pads** - No function
 
+### Sub Mode 5: Session
+
+Press right Sampler button to enter.
+
+* **Pads** - Start a clip.
+* **Shift (Left)+Pads** - Move the 4x8 session rectangle.
+
 
 ## Mode 3: Device Mode
 
@@ -156,7 +164,7 @@ Keep the *Right Shift* button pressed and press the *third pad on the left deck*
 * **Shift+4 On/Macro** - No function
 * **Play (Left)** - New: Creates a new clip on the selected track and slot, starts play and enables overdub.
 
-### Sub Mode 1, 2, 3 and 4
+### Sub Mode 1, 2, 3, 4 and 5
 
 Same as in Mix mode.
 
