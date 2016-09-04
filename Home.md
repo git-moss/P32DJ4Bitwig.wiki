@@ -25,7 +25,7 @@ The following functions are always the same in all modes.
 * **Loop Button (Left)** - Tap Tempo
 * **Loop (Right)** - Move play cursor (fast)
 * **Shift (Right)+Loop (Right)** - Move play cursor (slow)
-* **Loop Button (Right)** - Toggle metronome
+* **Loop/Tempo Button (Right)** - Toggle metronome
 * **Vol-/+** - Turn Headphone Volume Up or Down
 
 To change modes keep the *Right Shift* button pressed and use the lit pads on the left deck.
@@ -85,10 +85,7 @@ Keep the *Right Shift* button pressed and press the *second pad on the left deck
 * **Shift+4 Knobs** - Change the Panorama of track 1-4/5-8
 * **4 On/Macro Btns** - De-/Activate track 1-4/5-8
 * **Shift+4 On/Macro** - Toggle track monitor
-* **Cue (Left)** - Execute Duplicate
 * **Play (Left)** - Creates a new clip on the selected track and slot, starts play and enables overdub. Keep the button pressed and use the left SIZE/ADJUST knob to adjust the clip length.
-* **Pads (Loop)** - No function
-* **Pads (Hot Cue)** - No function
 
 ### Sub Mode 1: Mix
 
@@ -101,7 +98,7 @@ Press left Sampler button to enter.
     * 4th row: Rec Arm track 1-4/5-8
 * **Shift (Left)+Pads** - Select track bank
 * **Sync (Left)** - Open/close the window of the currently selected VST device (if any)
-* **Cue (Left)** - No function
+* **Cue (Left)** - Execute Duplicate
 
 ### Sub Mode 2: Drum Sequencer
 
@@ -122,8 +119,8 @@ Press left Loop button to enter.
     * 2nd row: Scale down/up
     * 3rd row: Base key down/up
     * 4th row: Octave down/up
-* **Sync (Left)+Pads** - No function
-* **Cue (Left)+Pads** - No function
+* **Sync (Left)** - Open/close the window of the currently selected VST device (if any)
+* **Cue (Left)** - Execute Duplicate
 
 ### Sub Mode 4: Program Change
 
@@ -133,8 +130,8 @@ Press left Hotcue button to enter.
 * **Shift (Left)+Pads**
     * 1st (top) row (left): Select program range: 1-32, 33-64, 65-96, 97-128
     * Pads on the right: Send bank change 1-16
-* **Sync (Left)+Pads** - No function
-* **Cue (Left)+Pads** - No function
+* **Sync (Left)** - Open/close the window of the currently selected VST device (if any)
+* **Cue (Left)** - Execute Duplicate
 
 ### Sub Mode 5: Session
 
@@ -142,6 +139,8 @@ Press right Sampler button to enter.
 
 * **Pads** - Start a clip.
 * **Shift (Left)+Pads** - Move the 4x8 session rectangle.
+* **Sync (Left)+Pads** - Stop clip playback on that track
+* **Cue (Left)** - Execute Duplicate
 
 
 ## Mode 3: Device Mode
