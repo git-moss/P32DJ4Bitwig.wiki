@@ -1,4 +1,4 @@
-#1.21 (Unreleased)
+#1.21
 New: Toggling VST window with Cue (Left) works now in all modes (except Drum and Session).
 Fixed: Cue in drum mode did also duplicate a clip when used to select a drum pad.
 
