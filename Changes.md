@@ -1,9 +1,8 @@
 #1.21
-New: Toggling VST window with Cue (Left) works now in all modes (except Drum and Session).
-Fixed: Cue in drum mode did also duplicate a clip when used to select a drum pad.
+* New: Toggling VST window with Cue (Left) works now in all modes (except Drum and Session).
+* Fixed: Cue in drum mode did also duplicate a clip when used to select a drum pad.
 
 # 1.20
-
 * New: New preference setting to limit the volume control to 0dB (DJ style).
 * New: If you keep the left play button pressed to create a new clip you can now change the clip length with the left SIZE/ADJUST knob.
 * New: Pressing Sampler Right enters a new session sub mode. Use left Shift for navigation.
