@@ -1,5 +1,7 @@
 #1.22 (unreleased)
 Requires Bitwig 1.3.15+
+* New: Shift(Left)+Play: Quantize active clip
+* New: Display notifications on sub-mode changes
 * New: Track scrolls into view when selected
 * Fixed: Scales did not update in sequencers.
 
