@@ -1,4 +1,4 @@
-#1.22 (unreleased)
+#1.22
 Requires Bitwig 1.3.15+
 * New: Shift(Left)+Play: Quantize active clip
 * New: Display notifications on sub-mode changes
