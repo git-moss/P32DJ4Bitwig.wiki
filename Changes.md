@@ -1,5 +1,6 @@
 #1.22 (unreleased)
-Requires Bitwig 1.3.14
+Requires Bitwig 1.3.15+
+* New: Track scrolls into view when selected
 * Fixed: Scales did not update in sequencers.
 
 #1.21
