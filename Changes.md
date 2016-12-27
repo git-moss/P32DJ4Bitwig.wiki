@@ -1,5 +1,6 @@
 #1.22 (unreleased)
 Requires Bitwig 1.3.14
+* Fixed: Scales did not update in sequencers.
 
 #1.21
 * New: Toggling VST window with Cue (Left) works now in all modes (except Drum and Session).
