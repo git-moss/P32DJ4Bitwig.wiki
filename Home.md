@@ -86,6 +86,7 @@ Keep the *Right Shift* button pressed and press the *second pad on the left deck
 * **4 On/Macro Btns** - De-/Activate track 1-4/5-8
 * **Shift+4 On/Macro** - Toggle track monitor
 * **Play (Left)** - Creates a new clip on the selected track and slot, starts play and enables overdub. Keep the button pressed and use the left SIZE/ADJUST knob to adjust the clip length.
+* **Shift (Left)+Play (Left)** - Quantize active clip
 
 ### Sub Mode 1: Mix
 
