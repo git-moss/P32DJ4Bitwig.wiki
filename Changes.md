@@ -1,4 +1,4 @@
-#2.00 (unreleased))
+#2.00 (unreleased)
 Requires Bitwig 2.0 Beta.
 * New: Press "B Load" to add a device after the currently selected one
 * New: Press Right Shift+"B Load" to add a device before the currently selected one
