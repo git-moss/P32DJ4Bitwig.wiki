@@ -71,7 +71,8 @@ For the *Shift* functions use the matching left or right Shift button depending 
 Keep the *Right Shift* button pressed and press the *second pad on the left deck* to enter that mode.
 
 * **Browse Button** - Open preset browser
-* **Load** - A: Add instrument track, B: Add audio track
+* **Load** - A: Add instrument track, B: Insert device after the currently selected one
+* **Shift+Load** - A: Add instrument track, B: Insert device before the currently selected one
 * **3-Band EQ** - Send 3-8 (Low A = Send 3 ... High B = Send 8)
 * **Record** - Start/Stop recording
 * **Slip** - Toggle launcher overdub
@@ -150,15 +151,15 @@ Keep the *Right Shift* button pressed and press the *third pad on the left deck*
 
 * **Browse Button** - Open preset browser
 * **Load** - A: Add instrument track, B: Add audio track
-* **3-Band EQ** - Macro 3-8 (Low A = Macro 3 ... High B = Macro 8)
+* **3-Band EQ** - Send 3-8 (Low A = Send 3 ... High B = Send 8)
 * **Record** - Start/Stop recording
 * **Slip** - Toggle launcher overdub
 * **Vol-/+** - No function
 * **Headphone** - A: Solo selected track, B: Mute selected track
 * **Volumefader** - A: Change Volume of selected track, B: Change Panorama of selected track
-* **Filter** - Change Macro 1/2 value (fast)
-* **Shift+Filter** - Change Macro 1/2 value (slow)
-* **Filter Button** - Reset Macro 1/2 value
+* **Filter** - Change Send 1/2 volume (fast)
+* **Shift+Filter** - Change Send 1/2 volume (slow)
+* **Filter Button** - Reset Send 1/2 volume
 * **4 Knobs** - Change the value of parameter 1-4/5-8 of the current device
 * **Shift+4 Knobs** - No function
 * **4 On/Macro Btns** - Turn on/off devices 1-8
