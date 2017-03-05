@@ -1,5 +1,5 @@
-#2.00 (unreleased)
-Requires Bitwig 2.0 Beta.
+#2.00
+Requires Bitwig 2.0.
 * New: Press "B Load" to add a device after the currently selected one
 * New: Press Right Shift+"B Load" to add a device before the currently selected one
 * New: Press Left Shift+"A Load" to add an audio track
