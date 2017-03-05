@@ -3,7 +3,7 @@ Requires Bitwig 2.0.
 * New: Press "B Load" to add a device after the currently selected one
 * New: Press Right Shift+"B Load" to add a device before the currently selected one
 * New: Press Left Shift+"A Load" to add an audio track
-* New: Since macros were removed, the EQ and Filter knobs control now the device parameteres in Device mode.
+* New: Since macros were removed, the EQ and Filter knobs control now the device parameters in Device mode.
 * Fixed: Notification was displayed for non-existing tracks
 
 #1.22
